@@ -1,0 +1,5 @@
+export { ProductHeader } from "./product-header"
+export { ProductGallery } from "./product-gallery"
+export { ProductDetailsCard } from "./product-details-card"
+export { ProductNotesCard } from "./product-notes-card"
+export { ProductTabs } from "./product-tabs"
